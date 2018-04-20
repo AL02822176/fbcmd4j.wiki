@@ -1,1 +1,2 @@
-Prueba
+La aplicacion, ingresa a tu facebook y realiza las funciones normales como, publicar, ver el muro, linkear un enlace, 
+por mucho que intente no logre hacer funcionar la aplicacion en eclipse y la termine realizando en Netbeans que fue con la que trabaje desde el inicio, funciona como deberia desde netbeans sin ningun fallo, ver imagenes del documento.
